@@ -1,0 +1,28 @@
+:root {
+  color-scheme: dark;
+  --background: #080d12;
+  --surface: #14282c;
+  --text: #e9f2f1;
+  --accent: #82e9d5;
+  font-family: system-ui, sans-serif;
+  background: var(--background);
+  color: var(--text);
+}
+body[data-theme="amber"] { --accent: #ffbf69; }
+body[data-theme="red"] { --accent: #ff6868; }
+body[data-theme="ice"] { --accent: #81c8ff; }
+body[data-theme="violet"] { --accent: #c5a5ff; }
+body[data-theme="rose"] { --accent: #ff96bf; }
+body[data-theme="lime"] { --accent: #bfe47e; }
+body[data-theme="silver"] { --accent: #e1e9f2; }
+main { max-width: 38rem; margin: 0 auto; padding: 1rem; }
+h1, legend { color: var(--accent); }
+fieldset { min-width: 0; margin: 1rem 0; border: 1px solid #466366; border-radius: 0.75rem; background: var(--surface); }
+label { display: block; margin: 0.5rem 0; }
+select, button, input { font: inherit; accent-color: var(--accent); }
+button, select, input:not([type="checkbox"]) { min-height: 44px; max-width: 100%; }
+button { margin: 0.2rem; padding: 0 0.65rem; }
+input[type="range"] { display: block; width: 100%; }
+.alarm { border-bottom: 1px solid #466366; padding: 0.5rem 0; }
+.days { display: flex; gap: 0 0.75rem; flex-wrap: wrap; }
+.days label { display: flex; align-items: center; min-height: 44px; }

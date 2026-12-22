@@ -1,0 +1,219 @@
+[
+  {
+    "name": "Хіт FM",
+    "id": "e75c8795-d8e6-456e-a0b2-6f5992966969",
+    "url": "https://online.hitfm.ua/HitFM_HD",
+    "tags": "UA • Україна",
+    "source": "https://www.radio-browser.info/history/e75c8795-d8e6-456e-a0b2-6f5992966969"
+  },
+  {
+    "name": "Kiss FM Ukrainian",
+    "id": "8fae0da6-d485-4e98-8860-d71720a49dcc",
+    "url": "https://online.kissfm.ua/KissFM_Ukr",
+    "tags": "UA • Україна",
+    "source": "https://www.radio-browser.info/history/8fae0da6-d485-4e98-8860-d71720a49dcc"
+  },
+  {
+    "name": "106.5 Kiss FM",
+    "id": "0a010e69-30ae-4b26-a3a8-b57b105d16ca",
+    "url": "https://online.kissfm.ua/KissFM_HD",
+    "tags": "UA • Україна",
+    "source": "https://www.radio-browser.info/history/0a010e69-30ae-4b26-a3a8-b57b105d16ca"
+  },
+  {
+    "name": "Lounge FM",
+    "id": "a39688fa-2959-4b0c-8bf7-8cf0bc9dd108",
+    "url": "https://cast.mediaonline.net.ua/loungefm320",
+    "tags": "UA • Україна",
+    "source": "https://www.radio-browser.info/history/a39688fa-2959-4b0c-8bf7-8cf0bc9dd108"
+  },
+  {
+    "name": "Radio ROKS Україна",
+    "id": "4748a2a9-2f27-4e4d-a15f-a91448a75830",
+    "url": "https://online.radioroks.ua/RadioROKS_HD",
+    "tags": "UA • Україна",
+    "source": "https://www.radio-browser.info/history/4748a2a9-2f27-4e4d-a15f-a91448a75830"
+  },
+  {
+    "name": "Мелодія FM",
+    "id": "673104f3-2e52-40f1-91df-d17306d63023",
+    "url": "https://online.melodiafm.ua/MelodiaFM",
+    "tags": "UA • Україна",
+    "source": "https://www.radio-browser.info/history/673104f3-2e52-40f1-91df-d17306d63023"
+  },
+  {
+    "name": "Radio Relax",
+    "id": "7a3745cd-bf32-493d-97b7-dac324354b7c",
+    "url": "https://online.radiorelax.ua/RadioRelax",
+    "tags": "UA • Україна",
+    "source": "https://www.radio-browser.info/history/7a3745cd-bf32-493d-97b7-dac324354b7c"
+  },
+  {
+    "name": "Kiss FM Moldova",
+    "id": "8b6000a2-0eeb-4eb2-8511-a168de0e9ce9",
+    "url": "https://live.kissfm.md/kissfm.chisinau",
+    "tags": "MD • Moldova",
+    "source": "https://www.radio-browser.info/history/8b6000a2-0eeb-4eb2-8511-a168de0e9ce9"
+  },
+  {
+    "name": "Radio Relax - Jazz & Blues",
+    "id": "f09eef4e-bcca-416b-9280-f69e6280fd02",
+    "url": "https://radio2.dixi.md/listen/relax_jazz__blues/relaxjazzblues128.aac",
+    "tags": "MD • Moldova",
+    "source": "https://www.radio-browser.info/history/f09eef4e-bcca-416b-9280-f69e6280fd02"
+  },
+  {
+    "name": "Retro FM Moldova",
+    "id": "91900e91-4864-4ff0-b782-50817669c4ac",
+    "url": "https://efir.retrofm.md:8000/retro",
+    "tags": "MD • Moldova",
+    "source": "https://www.radio-browser.info/history/91900e91-4864-4ff0-b782-50817669c4ac"
+  },
+  {
+    "name": "Radio Relax - lo-fi",
+    "id": "7a540c6b-a9d6-4722-a833-a6676629f539",
+    "url": "https://radio8.dixi.md/listen/relax_lofi/relax_lofi128.aac",
+    "tags": "MD • Moldova",
+    "source": "https://www.radio-browser.info/history/7a540c6b-a9d6-4722-a833-a6676629f539"
+  },
+  {
+    "name": "Megapolis Fm",
+    "id": "0e527d75-30db-4d43-850c-4db38984c18e",
+    "url": "https://megapolisfm.md:8443/886",
+    "tags": "MD • Moldova",
+    "source": "https://www.radio-browser.info/history/0e527d75-30db-4d43-850c-4db38984c18e"
+  },
+  {
+    "name": "Radio Noroc Moldova",
+    "id": "d86169ad-3b18-4c84-a330-9dd5b0a0e2a5",
+    "url": "https://stream.noroc.tv/radionoroc_aac",
+    "tags": "MD • Moldova",
+    "source": "https://www.radio-browser.info/history/d86169ad-3b18-4c84-a330-9dd5b0a0e2a5"
+  },
+  {
+    "name": "HIT FM Tricolor de Hituri",
+    "id": "434c8386-c889-47b3-aad6-42100dc1b84f",
+    "url": "https://radio3.dixi.md/listen/hit_fm_tricolour/hitfmtricolor128.aac",
+    "tags": "MD • Moldova",
+    "source": "https://www.radio-browser.info/history/434c8386-c889-47b3-aad6-42100dc1b84f"
+  },
+  {
+    "name": "WNYC",
+    "id": "7431c109-abad-54b0-ab98-0dc34664f774",
+    "url": "https://fm939.wnyc.org/wnycfm",
+    "tags": "News and talk",
+    "source": "https://wnyc.org/audio-other-formats"
+  },
+  {
+    "name": "WQXR",
+    "id": "1b639700-439d-5eae-acd7-4a41ec75aa98",
+    "url": "https://stream.wqxr.org/wqxr",
+    "tags": "Classical",
+    "source": "https://wnyc.org/audio-other-formats"
+  },
+  {
+    "name": "Z100",
+    "id": "b297673c-502c-59e5-8f7b-be756f763c91",
+    "url": "https://stream.revma.ihrhls.com/zc1469/hls.m3u8",
+    "tags": "New York hit music",
+    "source": "https://api.iheart.com/api/v2/content/liveStations/1469"
+  },
+  {
+    "name": "KIIS FM",
+    "id": "2629b65f-246f-5749-b2d4-83dc72832907",
+    "url": "https://stream.revma.ihrhls.com/zc185/hls.m3u8",
+    "tags": "Los Angeles hit music",
+    "source": "https://api.iheart.com/api/v2/content/liveStations/185"
+  },
+  {
+    "name": "KEXP",
+    "id": "af04062c-99d2-5ed2-b84d-94b7f150fa3b",
+    "url": "https://kexp.streamguys1.com/kexp160.aac",
+    "tags": "Independent music",
+    "source": "https://www.kexp.org/streaming-urls/"
+  },
+  {
+    "name": "KCRW",
+    "id": "8dab6197-8529-4ae7-9fa3-01bfa4f8a25a",
+    "url": "https://streams.kcrw.com/kcrw_aac",
+    "tags": "Public radio",
+    "source": "https://de1.api.radio-browser.info/json/stations/search?name=KCRW&countrycode=US&order=votes&reverse=true&hidebroken=true&limit=30"
+  },
+  {
+    "name": "WAMU",
+    "id": "11c28f97-0177-47d3-bf88-eb24b492c34f",
+    "url": "https://wamu.cdnstream1.com/wamu.mp3",
+    "tags": "News and talk",
+    "source": "https://de1.api.radio-browser.info/json/stations/search?name=WAMU&countrycode=US&order=votes&reverse=true&hidebroken=true&limit=30"
+  },
+  {
+    "name": "KQED",
+    "id": "1917c8c0-c1d8-4da8-b5db-971e3ac39f13",
+    "url": "https://streams.kqed.org/kqedradio?onsite=true",
+    "tags": "Public radio",
+    "source": "https://de1.api.radio-browser.info/json/stations/search?name=KQED&countrycode=US&order=votes&reverse=true&hidebroken=true&limit=30"
+  },
+  {
+    "name": "WBGO",
+    "id": "3487079b-91b1-4fb8-b315-c4150e705b7a",
+    "url": "https://ais-sa8.cdnstream1.com/3629_128.mp3",
+    "tags": "Jazz",
+    "source": "https://de1.api.radio-browser.info/json/stations/search?name=WBGO&countrycode=US&order=votes&reverse=true&hidebroken=true&limit=30"
+  },
+  {
+    "name": "KUSC",
+    "id": "c624a501-939a-11e9-a605-52543be04c81",
+    "url": "https://14103.live.streamtheworld.com/KUSCAAC96_SC",
+    "tags": "Classical",
+    "source": "https://de1.api.radio-browser.info/json/stations/search?name=KUSC&countrycode=US&order=votes&reverse=true&hidebroken=true&limit=30"
+  },
+  {
+    "name": "WTOP",
+    "id": "2748845d-79fa-414e-a78f-a8fc2093ae20",
+    "url": "https://playerservices.streamtheworld.com/api/livestream-redirect/WTOPFM.mp3",
+    "tags": "News",
+    "source": "https://de1.api.radio-browser.info/json/stations/search?name=WTOP&countrycode=US&order=votes&reverse=true&hidebroken=true&limit=30"
+  },
+  {
+    "name": "WWOZ",
+    "id": "8a0ceb07-5be0-50d3-a96c-4e5a5122ea81",
+    "url": "https://wwoz-sc.streamguys1.com/wwoz-hi.mp3",
+    "tags": "New Orleans music",
+    "source": "https://www.wwoz.org/listen/hi"
+  },
+  {
+    "name": "MAGIC 106.7 Boston",
+    "id": "f5ca840c-36fa-5526-b7d1-ef32f00715bb",
+    "url": "https://live.amperwave.net/direct/audacy-wmjxfmaac-imc",
+    "tags": "Boston adult contemporary · may be region restricted",
+    "source": "https://www.audacy.com/magic1067/live"
+  },
+  {
+    "name": "KISS 108 Boston",
+    "id": "0c9ac2fd-16e6-57f9-b29e-d36f91eea32f",
+    "url": "https://stream.revma.ihrhls.com/zc1097",
+    "tags": "Boston hit music",
+    "source": "https://api.iheart.com/api/v2/content/liveStations/1097"
+  },
+  {
+    "name": "WBZ NewsRadio 1030",
+    "id": "bc908115-2072-5b5b-ab0d-b966b3bffa59",
+    "url": "https://stream.revma.ihrhls.com/zc7729",
+    "tags": "Boston news",
+    "source": "https://api.iheart.com/api/v2/content/liveStations/7729"
+  },
+  {
+    "name": "WBUR 90.9 Boston",
+    "id": "e626756b-ffe0-5b7f-ad28-e580156fe762",
+    "url": "https://fm909.wbur.org/wbur_www",
+    "tags": "Boston public radio",
+    "source": "https://www.wbur.org/listen"
+  },
+  {
+    "name": "GBH 89.7 Boston",
+    "id": "28694044-58a7-5ae7-936d-6d2aa0c55862",
+    "url": "https://streams.audio.wgbh.org/wgbh",
+    "tags": "Boston public radio",
+    "source": "https://www.wgbh.org/radio"
+  }
+]
